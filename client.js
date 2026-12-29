@@ -25,7 +25,7 @@ window.__ModuleLoader__.load({
     var useCallback = React.useCallback;
     var useMemo = React.useMemo;
 
-    var inject = ['slots', 'timer', 'locale', 'remote', 'layout', 'sidebarRight', 'sidebarRightTabs'];
+    var inject = ['slots', 'locale', 'remote', 'layout', 'sidebarRight', 'sidebarRightTabs'];
 
     var SCREEN_W = 256;
     var SCREEN_H = 240;
@@ -4734,7 +4734,7 @@ window.__ModuleLoader__.load({
       ctx.effect(async function () {
         try {
           var dispose = await ctx.remote.$mount(FC_REMOTE);
-          var service = ctx.reflect.get('remote.fcGames');
+          var service = ctx.reflect.get('remote:fcGames');
           if (!service) {
             void dispose();
             throw new Error('dsh-fc-games: remote namespace did not mount');
